@@ -8,7 +8,7 @@
 - **Direct sources** include the CC, DD and HH PZT scans, TEM movies, STEM and AFM sources, public Google Drive folders, Zenodo records, selected Hugging Face datasets and the five masked image packages from the organisers’ scoring service. The notebook calls the download endpoint only.
 - **Large datasets** can exceed typical Drive quotas. TileBac runs last. Change TILEBAC to False to skip it. The default reserves 2 GB. Check free space before starting. A Colab session can time out during large transfers. Re-run to resume at file boundaries. Do not rely on a partial download as a completed dataset.
 - **Manual sources** include the OneDrive and Box folders, NOMAD projects, community collections, restricted data and challenges that need a simulator or instrument. The original brief is the source for access links that can expire. No signed links or credentials are stored in this catalogue.
-- **Verification** uses provider checksums when available, and size or ZIP checks for other downloads. The log records files copied by the Drive API separately. Filter the repository table using the **Status** heading. The two sources returning 404 can be private, renamed or unavailable.
+- **Verification** uses provider checksums when available, and size or ZIP checks for other downloads. The log records files copied by the Drive API separately. Filter the repository table using the **Status** heading. The original links for SPARE and Virtual SEM returned 404. For cards 3.2 and 3.3, all three Python modules in each supplied wheel match [semtwin 0.3.0](https://github.com/daguiam/semtwin-hackathon) byte for byte. Its virtual samples remain on the competition server. SPARE data were unavailable.
 
 ## Reading the results
 

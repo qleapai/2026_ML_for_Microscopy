@@ -16,6 +16,9 @@
 [submodule "catalog/linked/cab-ucf__tem_sim"]
 	path = catalog/linked/cab-ucf__tem_sim
 	url = https://github.com/cab-ucf/tem_sim.git
+[submodule "catalog/linked/daguiam__semtwin-hackathon"]
+	path = catalog/linked/daguiam__semtwin-hackathon
+	url = https://github.com/daguiam/semtwin-hackathon.git
 [submodule "catalog/linked/glorenz1__atomfab-gym"]
 	path = catalog/linked/glorenz1__atomfab-gym
 	url = https://github.com/glorenz1/atomfab-gym.git

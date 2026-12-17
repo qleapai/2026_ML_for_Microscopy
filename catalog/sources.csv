@@ -64,8 +64,10 @@ ID,Modality,Source,Location,Access
 2.11,SPT,zenodo.org,https://zenodo.org/records/24957323,Source link
 3.1,AFM,smartafm.com,https://smartafm.com/,Source link
 3.2,SEM,virtual-sem-hackathon.bracara-photonics.com,https://virtual-sem-hackathon.bracara-photonics.com,Source link
+3.2,SEM,daguiam/semtwin-hackathon,https://github.com/daguiam/semtwin-hackathon,Pinned link only
 3.2,SEM,daguiam/virtual-instruments-SEM,https://github.com/daguiam/virtual-instruments-SEM,Unavailable (404)
 3.3,SEM,virtual-sem-hackathon.bracara-photonics.com,https://virtual-sem-hackathon.bracara-photonics.com,Source link
+3.3,SEM,daguiam/semtwin-hackathon,https://github.com/daguiam/semtwin-hackathon,Pinned link only
 3.3,SEM,daguiam/virtual-instruments-SEM,https://github.com/daguiam/virtual-instruments-SEM,Unavailable (404)
 3.4,Optical,Challenge instructions,https://github.com/qleapai/2026_ML_for_Microscopy/tree/main/3.%20Active%20Experiment/3.4_RAINBOT%3A%20Match%20a%20Target%20Color,Brief
 3.5,AFM,doi.org,https://doi.org/10.5281/zenodo.25105350,Source link

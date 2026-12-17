@@ -10,6 +10,7 @@ Probe-Particle/ppafm,1.4,Reference only,,https://github.com/Probe-Particle/ppafm
 cab-ucf/tem_cnt_data,3.6,Pinned link only,,https://github.com/cab-ucf/tem_cnt_data,712f1dde2f2ba13ff134bf9514467d3dd447f57f,GPL-3.0
 cab-ucf/tem_sim,3.6,Pinned link only,,https://github.com/cab-ucf/tem_sim,73e62510aa1c0aed5e8520a1be524c771f242c4d,GPL-3.0
 christophys/MLM3_Challenges,"2.4, 2.5, 3.11, 3.12, 3.13, 3.23, 3.24",Verified,https://github.com/qleapai/MLM3_Challenges,https://github.com/christophys/MLM3_Challenges,22869598d4662abd09d95ef509d1f6e68bbcf054,Apache-2.0
+daguiam/semtwin-hackathon,"3.2, 3.3",Pinned link only,,https://github.com/daguiam/semtwin-hackathon,312fc7edfb21b2cc2cda5d28559620b34bf6c2ba,NOASSERTION
 daguiam/virtual-instruments-SEM,"3.2, 3.3",Unavailable (404),,https://github.com/daguiam/virtual-instruments-SEM,,See source
 glorenz1/atomfab-gym,3.18,Pinned link only,,https://github.com/glorenz1/atomfab-gym,28e3492c5cb6b50b943d418387cbcced1f6af98b,MIT
 icthrm/Sparse-Sampling-Reconstruction,1.25,Pinned link only,,https://github.com/icthrm/Sparse-Sampling-Reconstruction,53c30f8b9fa68c03ab08edf27ea8c1310b4ced8a,See source
