@@ -28,7 +28,7 @@ ID,Modality,Source,Location,Access
 1.17,SDM / AFM,yunseokAFM/Machine-Learning-for-Microscopy-Hackathon-3,https://github.com/qleapai/Machine-Learning-for-Microscopy-Hackathon-3,Verified
 1.18,STEM,doi.org,https://doi.org/10.18126/E73H-3W6N,Source link
 1.18,STEM,zenodo.org,https://zenodo.org/records/10887716,Source link
-1.18,STEM,DL4EM/michack3-trustworthy-atoms,https://github.com/DL4EM/michack3-trustworthy-atoms,Pending fork
+1.18,STEM,DL4EM/michack3-trustworthy-atoms,https://github.com/DL4EM/michack3-trustworthy-atoms,Pinned link only
 1.19,cryo-EM,huggingface.co,https://huggingface.co/datasets/LynnMass/tilebac-stitched-montage,Source link
 1.19,cryo-EM,huggingface.co,https://huggingface.co/datasets/LynnMass/tilebac-ULDM-tiles,Source link
 1.19,cryo-EM,huggingface.co,https://huggingface.co/datasets/LynnMass/tilebac-ULDM-benchmark-dataset,Source link
@@ -40,7 +40,7 @@ ID,Modality,Source,Location,Access
 1.24,c-AFM,github.com,https://github.com/qleapai/2026_ML_for_Microscopy/tree/main/1.%20Data%20Analysis%20%26%20Reconstruction/1.24_Defect-Induced%20Electronic%20States%20in%20MoS%E2%82%82%20Using%20Conductive%20Atomic%20Force%20Microscopy,See original link in brief
 1.24,c-AFM,joshers1998/MicroscopyHackathonProblem2026_UCMerced,https://github.com/qleapai/MicroscopyHackathonProblem2026_UCMerced,Verified
 1.25,STEM,huggingface.co,https://huggingface.co/datasets/gary23ai/EMSeek/tree/main/atomic_defects,Source link
-1.25,STEM,icthrm/Sparse-Sampling-Reconstruction,https://github.com/icthrm/Sparse-Sampling-Reconstruction,Pending fork
+1.25,STEM,icthrm/Sparse-Sampling-Reconstruction,https://github.com/icthrm/Sparse-Sampling-Reconstruction,Pinned link only
 1.26,SPT,zenodo.org,https://zenodo.org/records/24957323,Source link
 1.27,AFM / PFM / KPFM / STEM,huggingface.co,https://huggingface.co/spaces/adityaraghavan98/mic-hackathon-1.27-scoring,Source link
 1.27,AFM / PFM / KPFM / STEM,pycroscopy/DTMicroscope,https://github.com/qleapai/DTMicroscope,Verified
@@ -69,10 +69,10 @@ ID,Modality,Source,Location,Access
 3.3,SEM,daguiam/virtual-instruments-SEM,https://github.com/daguiam/virtual-instruments-SEM,Unavailable (404)
 3.4,Optical,Challenge instructions,https://github.com/qleapai/2026_ML_for_Microscopy/tree/main/3.%20Active%20Experiment/3.4_RAINBOT%3A%20Match%20a%20Target%20Color,Brief
 3.5,AFM,doi.org,https://doi.org/10.5281/zenodo.25105350,Source link
-3.5,AFM,yunusedogan/TipVoxel,https://github.com/yunusedogan/TipVoxel,Pending fork
+3.5,AFM,yunusedogan/TipVoxel,https://github.com/yunusedogan/TipVoxel,Pinned link only
 3.6,TEM,cab-ucf.github.io,https://cab-ucf.github.io/tem/,Source link
-3.6,TEM,cab-ucf/tem_cnt_data,https://github.com/cab-ucf/tem_cnt_data,Pending fork
-3.6,TEM,cab-ucf/tem_sim,https://github.com/cab-ucf/tem_sim,Pending fork
+3.6,TEM,cab-ucf/tem_cnt_data,https://github.com/cab-ucf/tem_cnt_data,Pinned link only
+3.6,TEM,cab-ucf/tem_sim,https://github.com/cab-ucf/tem_sim,Pinned link only
 3.7,TEM / STEM,Advanced-EM/TEM-view-hackathon-2026,https://github.com/qleapai/TEM-view-hackathon-2026,Verified
 3.8,TEM / STEM,Advanced-EM/TEM-view-hackathon-2026,https://github.com/qleapai/TEM-view-hackathon-2026,Verified
 3.9,TEM / STEM,Advanced-EM/TEM-view-hackathon-2026,https://github.com/qleapai/TEM-view-hackathon-2026,Verified
@@ -80,21 +80,21 @@ ID,Modality,Source,Location,Access
 3.11,TEM,christophys/MLM3_Challenges,https://github.com/qleapai/MLM3_Challenges,Verified
 3.12,Automation,christophys/MLM3_Challenges,https://github.com/qleapai/MLM3_Challenges,Verified
 3.13,Automation,christophys/MLM3_Challenges,https://github.com/qleapai/MLM3_Challenges,Verified
-3.14,Hyperspectral,yongtaoliu/notebooks,https://github.com/yongtaoliu/notebooks,Pending fork
+3.14,Hyperspectral,yongtaoliu/notebooks,https://github.com/yongtaoliu/notebooks,Pinned link only
 3.15,AFM,Challenge instructions,https://github.com/qleapai/2026_ML_for_Microscopy/tree/main/3.%20Active%20Experiment/3.15_Imaging%20optimization%20in%20WaveMode,Brief
 3.16,AFM,Challenge instructions,https://github.com/qleapai/2026_ML_for_Microscopy/tree/main/3.%20Active%20Experiment/3.16_Real%20tip%20position,Brief
 3.17,AFM,Challenge instructions,https://github.com/qleapai/2026_ML_for_Microscopy/tree/main/3.%20Active%20Experiment/3.17_Navigation%20in%203D,Brief
-3.18,STM / atom manipulation,glorenz1/atomfab-gym,https://github.com/glorenz1/atomfab-gym,Pending fork
+3.18,STM / atom manipulation,glorenz1/atomfab-gym,https://github.com/glorenz1/atomfab-gym,Pinned link only
 3.19,SEM,zenodo.org,https://zenodo.org/records/21931379,Source link
-3.19,SEM,DL4EM/michack3-reliable-sem,https://github.com/DL4EM/michack3-reliable-sem,Pending fork
+3.19,SEM,DL4EM/michack3-reliable-sem,https://github.com/DL4EM/michack3-reliable-sem,Pinned link only
 3.20,TEM holography,zenodo.org,https://zenodo.org/records/15222400,Source link
 3.20,TEM holography,zenodo.org,https://zenodo.org/records/21108532,Source link
 3.20,TEM holography,zenodo.org,https://zenodo.org/records/22226804,Source link
-3.20,TEM holography,DL4EM/michack3-trustworthy-holography,https://github.com/DL4EM/michack3-trustworthy-holography,Pending fork
-3.21,SEM / STEM,KenanElibol/TwinLitho,https://github.com/KenanElibol/TwinLitho,Pending fork
+3.20,TEM holography,DL4EM/michack3-trustworthy-holography,https://github.com/DL4EM/michack3-trustworthy-holography,Pinned link only
+3.21,SEM / STEM,KenanElibol/TwinLitho,https://github.com/KenanElibol/TwinLitho,Pinned link only
 3.22,TEM,cab-ucf.github.io,https://cab-ucf.github.io/tem/,Source link
 3.23,SEM,paperproject.org,https://paperproject.org/semgallery/semgallery4c.html,Source link
 3.23,SEM,christophys/MLM3_Challenges,https://github.com/qleapai/MLM3_Challenges,Verified
 3.24,SEM,christophys/MLM3_Challenges,https://github.com/qleapai/MLM3_Challenges,Verified
 3.25,SEM,zenodo.org,https://zenodo.org/records/25042491,Source link
-3.25,SEM,zzy-kevin/SEM-FASTGym,https://github.com/zzy-kevin/SEM-FASTGym,Pending fork
+3.25,SEM,zzy-kevin/SEM-FASTGym,https://github.com/zzy-kevin/SEM-FASTGym,Pinned link only

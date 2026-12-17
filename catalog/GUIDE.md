@@ -15,3 +15,15 @@
 Open transfer.csv in the destination. Review rows marked failed, blocked, quota or manual. Before retrying, check the provider's terms, permissions and free space. No code in the notebook executes downloaded repositories or loads saved Python objects. Treat pickle, model weights and notebooks as untrusted until inspected. The original source licences apply to every collection. A link in the index does not grant redistribution rights.
 
 The microscopy data belong to their original creators. The [organisers’ repository](https://github.com/KalininGroup/2026_ML_for_Microscopy) provides the task descriptions. The [PFM record](https://doi.org/10.5281/zenodo.23320090) is by Roger Proksch, CC BY 4.0. The [1.27 scoring service](https://huggingface.co/spaces/adityaraghavan98/mic-hackathon-1.27-scoring) supplies masked examples. The project catalogue contains no team submissions or voice files.
+
+## Linked repositories
+
+The linked directory contains Git submodules for the accessible challenge repositories that could not be forked during collection. GitHub shows the source and commit for each one. These are links to exact versions, separate from the verified personal forks. To download their contents as well as the challenge tree, run the following commands. Review the downloaded code before executing anything.
+
+```sh
+git clone --branch datasets --single-branch https://github.com/qleapai/2026_ML_for_Microscopy.git
+cd 2026_ML_for_Microscopy
+git submodule update --init --jobs 2
+```
+
+The Google Drive notebook downloads separate ZIP files from those same pinned commits.

@@ -1,0 +1,33 @@
+[submodule "catalog/linked/DL4EM__michack3-reliable-sem"]
+	path = catalog/linked/DL4EM__michack3-reliable-sem
+	url = https://github.com/DL4EM/michack3-reliable-sem.git
+[submodule "catalog/linked/DL4EM__michack3-trustworthy-atoms"]
+	path = catalog/linked/DL4EM__michack3-trustworthy-atoms
+	url = https://github.com/DL4EM/michack3-trustworthy-atoms.git
+[submodule "catalog/linked/DL4EM__michack3-trustworthy-holography"]
+	path = catalog/linked/DL4EM__michack3-trustworthy-holography
+	url = https://github.com/DL4EM/michack3-trustworthy-holography.git
+[submodule "catalog/linked/KenanElibol__TwinLitho"]
+	path = catalog/linked/KenanElibol__TwinLitho
+	url = https://github.com/KenanElibol/TwinLitho.git
+[submodule "catalog/linked/cab-ucf__tem_cnt_data"]
+	path = catalog/linked/cab-ucf__tem_cnt_data
+	url = https://github.com/cab-ucf/tem_cnt_data.git
+[submodule "catalog/linked/cab-ucf__tem_sim"]
+	path = catalog/linked/cab-ucf__tem_sim
+	url = https://github.com/cab-ucf/tem_sim.git
+[submodule "catalog/linked/glorenz1__atomfab-gym"]
+	path = catalog/linked/glorenz1__atomfab-gym
+	url = https://github.com/glorenz1/atomfab-gym.git
+[submodule "catalog/linked/icthrm__Sparse-Sampling-Reconstruction"]
+	path = catalog/linked/icthrm__Sparse-Sampling-Reconstruction
+	url = https://github.com/icthrm/Sparse-Sampling-Reconstruction.git
+[submodule "catalog/linked/yongtaoliu__notebooks"]
+	path = catalog/linked/yongtaoliu__notebooks
+	url = https://github.com/yongtaoliu/notebooks.git
+[submodule "catalog/linked/yunusedogan__TipVoxel"]
+	path = catalog/linked/yunusedogan__TipVoxel
+	url = https://github.com/yunusedogan/TipVoxel.git
+[submodule "catalog/linked/zzy-kevin__SEM-FASTGym"]
+	path = catalog/linked/zzy-kevin__SEM-FASTGym
+	url = https://github.com/zzy-kevin/SEM-FASTGym.git
